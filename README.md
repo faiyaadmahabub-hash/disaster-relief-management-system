@@ -8,7 +8,6 @@
 
 ## Table of Contents
 - [Overview](#overview)
-- [Assignment Context](#assignment-context)
 - [Features](#features)
 - [Data Structures Implementation](#data-structures-implementation)
 - [System Architecture](#system-architecture)
@@ -34,13 +33,6 @@ This project demonstrates practical application of fundamental data structures (
 
 ---
 
-## Assignment Context
-
-**Course**: CT077-3-2-DSTR (Data Structures)
-**Institution**: Asia Pacific University of Technology and Innovation
-**Assignment**: Lab Evaluation Work #2 (30 Marks)
-**Duration**: Week 10 - Week 14
-**Academic Period**: 202504
 
 ### Objectives
 - Develop a disaster relief logistics operation model in C++
@@ -301,19 +293,6 @@ DisasterReliefSystem.exe
 
 ---
 
-## Team Members
-
-**Group**: G10
-**Team Members**:
-- TP077983
-- TP078574
-- TP078931
-
-**Contributions**:
-Each member implemented one module with complete integration, following pair programming and code review practices to ensure consistency and quality.
-
----
-
 ## Screenshots
 
 ### Main Menu
@@ -462,7 +441,7 @@ struct Vehicle {
 
 ## References
 
-- Assignment Brief: *CT077-3-2-DSTR Lab Evaluation Work #2*
+- Assignment Brief: *CT077-3-2-DSTR*
 - Course: Data Structures (CT077-3-2-DSTR)
 - Institution: Asia Pacific University of Technology and Innovation
 
@@ -471,12 +450,6 @@ struct Vehicle {
 ## License
 
 This project is developed for academic purposes as part of the Data Structures course at APU. All rights reserved to the respective team members and the institution.
-
----
-
-## Contact
-
-For questions or collaboration opportunities, please contact the team members through the university portal.
 
 ---
 
