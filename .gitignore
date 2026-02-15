@@ -1,0 +1,32 @@
+# CodeBlocks files
+*.cbp
+*.layout
+*.depend
+*.save
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# Build directories
+bin/
+obj/
+Debug/
+Release/
+
+# IDE files
+.vscode/
+.idea/
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*~
+*.bak
