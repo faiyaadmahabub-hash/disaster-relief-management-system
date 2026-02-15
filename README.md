@@ -453,5 +453,5 @@ This project is developed for academic purposes as part of the Data Structures c
 
 ---
 
-**Built with dedication by Group 10**
+**Built with dedication:**
 *Making disaster relief operations more efficient through data structures*
