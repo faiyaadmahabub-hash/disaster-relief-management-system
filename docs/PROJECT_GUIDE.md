@@ -1,10 +1,10 @@
 # Disaster Relief Logistics Management System
 
-> Preserved original coursework guide. Fresh verification on 17 October 2026 compiled and ran the application, checked main-menu shutdown, and exercised four deterministic ordering scenarios through the real module methods. See [VERIFICATION.md](VERIFICATION.md). Claims such as validation for every input, exhaustive memory safety, efficiency and real-world operational suitability are not established by these checks; all records are in-memory teaching data. Broken original screenshot/team anchors and the badge link to a nonexistent LICENSE are historical documentation, not new evidence.
+> Preserved original coursework guide. Fresh verification on 17 October 2026 compiled and ran the application, checked main-menu shutdown, and exercised four deterministic ordering scenarios through the real module methods. See [VERIFICATION.md](VERIFICATION.md). Claims such as validation for every input, exhaustive memory safety, efficiency and real-world operational suitability are not established by these checks; all records are in-memory teaching data. Original screenshot/team anchors are historical documentation, not new execution evidence.
 
 [![C++](https://img.shields.io/badge/C++-11+-blue.svg)](https://isocpp.org/)
-[![License](https://img.shields.io/badge/license-Academic-green.svg)](LICENSE)
-[![Data Structures](https://img.shields.io/badge/Data_Structures-Stack%20|%20Queue%20|%20Priority%20Queue%20|%20Circular%20Queue-orange.svg)](README.md)
+Academic coursework; rights notice retained in [License](#license).
+[![Data Structures](https://img.shields.io/badge/Data_Structures-Stack%20|%20Queue%20|%20Priority%20Queue%20|%20Circular%20Queue-orange.svg)](../README.md)
 
 > A comprehensive disaster relief logistics management system built using core data structures in C++, simulating real-world emergency response operations.
 
