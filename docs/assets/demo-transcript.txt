@@ -1,0 +1,40 @@
+Compile original application: g++ -std=c++11 -Wall -Wextra *.cpp -o <temp>/relief.exe
+Compiler exit: 0
+Real main menu startup + choice 5 shutdown: passed (exit 0)
+Disaster relief | fictional fixtures | MinGW GCC 6.3.0 | 2026-10-17
+
+Supply stack: last packed, first dispatched
+  Supply ID: 1
+  Supply ID: 2
+  | ID: 2 | Type: Food | Qty: 20                             |
+  | ID: 1 | Type: Water | Qty: 10                            |
+Ordering assertion passed: ID: 2 | Type: Food before ID: 1 | Type: Water
+
+Volunteer queue: first registered, first deployed
+  Volunteer ID: 1
+  Volunteer ID: 2
+  | ID: 1 | Name: Demo A                                     |
+  | ID: 2 | Name: Demo B                                     |
+Ordering assertion passed: Name: Demo A before Name: Demo B
+
+Emergency priority: critical ahead of earlier low request
+  Emergency ID: 1
+  Emergency ID: 2
+  | ID: 2 | Priority: CRITICAL                               |
+  | Location: Example critical                               |
+  | ID: 1 | Priority: LOW                                    |
+  | Location: Example low                                    |
+Ordering assertion passed: Location: Example critical before Location: Example low
+
+Vehicle circular queue: rotated front moves behind second vehicle
+  Vehicle ID: 1
+  Vehicle ID: 2
+  | ID: 1 | Type: Truck | Plate: DEMO-A                      |
+  Vehicle DEMO-A status updated to: In-Use
+  Next vehicle in rotation: DEMO-B (Bus)
+  | ID: 2 | Type: Bus | Plate: DEMO-B                        |
+  Vehicle DEMO-B status updated to: Maintenance
+  Next vehicle in rotation: DEMO-A (Truck)
+Ordering assertion passed: Next vehicle in rotation: DEMO-B before Next vehicle in rotation: DEMO-A
+
+All four real module ordering checks passed. Data is in memory only.
